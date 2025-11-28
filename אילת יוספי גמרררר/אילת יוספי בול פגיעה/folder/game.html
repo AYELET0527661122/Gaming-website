@@ -1,0 +1,123 @@
+﻿
+<!-- <!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>משחק בול פגיעה</title>
+    <link href="StyleSheet.css" rel="stylesheet" />
+    <script src="../../index.js"></script>
+    <script src="JavaScript.js"></script>
+    <script>
+        function Build() {
+            // יצירת כפתור לתפריט הראשי
+            const button = document.createElement('button');
+            button.className = 'buttons';
+            button.onclick = openEnter;
+            button.textContent = 'לתפריט הראשי';
+            
+            // יצירת divים
+            const messDiv = document.createElement('div');
+            messDiv.id = 'mess';
+
+            const boardDiv = document.createElement('div');
+            boardDiv.id = 'board';
+
+            const containerGame2 = document.createElement('div');
+            containerGame2.className = 'containerGame2';
+            containerGame2.appendChild(boardDiv);
+
+            const footer = document.createElement('footer');
+            footer.className = 'item';
+            footer.id = 'palete';
+
+            // יצירת צבעים בצורת divים
+            const colors = [
+                'rgb(243, 10, 153)',
+                'rgb(0, 38, 255)',
+                'rgb(153, 11, 202)',
+                'rgb(255, 106, 0)',
+                'rgb(255, 250, 0)',
+                'rgb(0, 255, 33)',
+                'rgb(255, 0, 0)',
+                'rgb(0, 169, 255)'
+            ];
+
+            colors.forEach(color => {
+                const colorDiv = document.createElement('div');
+                colorDiv.dataset.des = color;
+                colorDiv.onclick = Paint;
+                footer.appendChild(colorDiv);
+            });
+
+            // בניית מבנה הדף
+            const containGame = document.createElement('div');
+            containGame.className = 'containGame';
+            containGame.appendChild(messDiv);
+            containGame.appendChild(containerGame2);
+            containGame.appendChild(footer);
+
+            // הוספת הכל לגוף הדף
+            document.body.appendChild(button);
+            document.body.appendChild(containGame);
+        }
+
+        function openEnter() {
+            // כאן תוכל להוסיף את הלוגיקה שלך לפתיחת התפריט הראשי
+        }
+
+        function Paint() {
+            // כאן תוכל להוסיף את הלוגיקה שלך לצביעת אלמנטים
+        }
+
+        function closse() {
+            // כאן תוכל להוסיף את הלוגיקה שלך לסגירת הדף
+        }
+    </script>
+</head>
+<body onload="Build()" onunload="closse()">
+</body>
+</html> -->
+
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>משחק בול פגיעה</title>
+    <link href="StyleSheet.css" rel="stylesheet" />
+    <script src="../../index.js"></script>
+    <script src="JavaScript.js"></script><script src="../../audio.js" defer></script>
+</head>
+<body onload="Build()" onunload="closse()">
+     <button class="buttons" onclick="openEnter()">לתפריט הראשי</button>
+     <audio id="sound" src="4.mp3" loop></audio>
+    <button id="toggleButton">🔊 </button>
+    <div class="containGame">
+        <div id="mess"></div>
+        <div class="containerGame2">
+            <div id="board"></div> 
+        </div>
+        <footer class="item" id="palete">
+            <div data-des="rgb(243, 10, 153)" onclick="Paint()"></div>
+            <div data-des="rgb(0, 38, 255)" onclick="Paint()"></div>
+            <div data-des="rgb(153, 11, 202)" onclick="Paint()"></div>
+            <div data-des="rgb(255, 106, 0)" onclick="Paint()"></div>
+            <div data-des="rgb(255, 250, 0)" onclick="Paint()"></div>
+            <div data-des="rgb(0, 255, 33)" onclick="Paint()"></div>
+            <div data-des="rgb(255, 0, 0)" onclick="Paint()"></div>
+            <div data-des="rgb(0, 169, 255)" onclick="Paint()"></div>
+            
+        </footer>
+    </div> 
+</body>
+</html>

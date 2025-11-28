@@ -1,0 +1,81 @@
+#toggleButton{
+    border:none;
+    background-color: beige;
+    font-size: 80px;
+
+}
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    direction: rtl;
+    justify-content: center; 
+    background-color:beige;
+}
+h1{
+    font-size: xxx-large;
+    font-family: serif;
+    color: palevioletred;
+    
+}
+#textToType {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.correct {
+    color: green;
+}
+
+.incorrect {
+    color: red;
+}
+
+input{
+    font-size: 25px;
+    width: 80vw;
+    height: 10vh;
+    font-family: serif;
+    color: rgb(143, 91, 108);
+    background-color:pink;
+    
+}.link-container {
+    position: absolute; 
+    top: 20px; 
+    left: 20px;
+    text-align: left;
+}
+a {
+    text-decoration: none;
+    color: palevioletred;
+    display: block; 
+    margin: 10px 0; 
+    text-decoration: none; 
+    
+    font-size: 38px; 
+}
+
+a:hover {
+    color: pink; 
+    text-decoration: underline; 
+}
+#reset-button {
+    background-color: pink; 
+    color: gray; 
+    border: none; 
+    border-radius: 5px;
+    padding: 10px 20px; 
+    cursor: pointer; 
+    font-size: 16px; 
+    transition: background-color 0.3s ease; 
+    }
+    
+    #reset-button:hover {
+    background-color: palevioletred;
+    }
+    .reset-container {
+        display: flex; 
+        justify-content: flex-end; 
+        position: absolute; 
+        top: 20px; 
+        right: 20px; 
+    }

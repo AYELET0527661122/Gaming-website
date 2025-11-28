@@ -1,0 +1,127 @@
+#toggleButton{
+    border:none;
+    background-color: beige;
+    font-size: 80px;
+    margin-left: -20vw;
+
+}
+a {
+    text-decoration: none;
+    color: palevioletred;
+    display: block; 
+    margin: 10px 0; 
+    text-decoration: none; 
+    
+    font-size: 38px; 
+}
+
+a:hover {
+    color: pink; 
+    text-decoration: underline; 
+}
+.link-container {
+    position: absolute; 
+    top: 20px; 
+    left: 20px;
+    text-align: left;
+}
+ body {
+    font-family: Arial, sans-serif;
+    display: flex;
+     justify-content: center; 
+    background-color:beige;
+} 
+.timer {
+    font-size: 48px;
+    margin-bottom: 20px;
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
+.container {
+    text-align: center; 
+}
+
+.game-board {
+     display: grid; 
+     grid-template-columns: repeat(auto-fill, minmax(100px, 1fr)); 
+    gap: 10px; 
+     margin-top: 20px; 
+}
+h1{
+    font-size: xxx-large;
+    font-family: serif;
+    color: palevioletred;
+    
+}
+label{
+    font-size: xxx-large;
+    font-family: serif;
+    color: palevioletred;
+
+}
+input{
+    font-size: xx-large;
+    font-family: serif;
+    color: palevioletred;
+    background-color:pink;
+    
+}
+button{
+    font-size: xx-large;
+    font-family: serif;
+    color: palevioletred;
+    background-color: pink;
+    border-radius: 2.5px;
+}
+
+.card {
+    width: 100px;
+    height: 100px;
+    position: relative;
+    transition: opacity 0.3s ease;
+}
+
+.card .front {
+    height: 100%;
+    border-radius: 2.5px;
+    border:palevioletred solid  3px;
+}
+
+.card.flipped .back {
+    display: none;
+}
+
+.back {
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color:pink;
+    border:palevioletred solid  3px;
+    border-radius: 2.5px;
+    font-size: 50px;
+}
+#reset-button {
+    background-color: pink; 
+    color: gray; 
+    border: none; 
+    border-radius: 5px;
+    padding: 10px 20px; 
+    cursor: pointer; 
+    font-size: 16px; 
+    transition: background-color 0.3s ease; 
+    }
+    
+    #reset-button:hover {
+    background-color: palevioletred;
+    }
+    .reset-container {
+        display: flex; 
+        justify-content: flex-end; 
+        position: absolute; 
+        top: 20px; 
+        right: 20px; 
+    }

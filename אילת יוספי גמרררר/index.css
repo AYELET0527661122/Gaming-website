@@ -1,0 +1,95 @@
+
+
+body {
+    font-family: Arial, sans-serif; 
+    margin: 0; 
+    padding: 20px; 
+    background-color: beige
+}
+
+.container {
+    display: flex; 
+    flex-wrap: wrap; 
+    justify-content: space-around; 
+}
+
+.container2 {
+    display: flex;
+    flex-wrap: wrap; 
+    justify-content: center; 
+    gap: 20px; 
+}
+
+.arti1 {
+    background-color: pink; 
+    border: 2px solid palevioletred; 
+    border-radius: 10px; 
+    padding: 15px; 
+    width: 200px; 
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); 
+    text-align: center; 
+    transition: transform 0.2s; 
+}
+
+.arti1:hover {
+    transform: scale(1.05); 
+}
+
+
+.arti1 a {
+    text-decoration: none; 
+    color: gray; 
+    font-weight: bold; 
+}
+
+.arti1 a:hover {
+    text-decoration: underline; 
+}
+#a {
+    text-decoration: none;
+    color: palevioletred;
+    display: block; 
+    margin: 10px 0; 
+    text-decoration: none; 
+    
+    font-size: 38px; 
+}
+h1 {
+    transform: translateY(-50px); 
+    opacity: 0; 
+    color: palevioletred;
+    transition: transform 0.5s ease-out, opacity 0.5s ease-out;
+}
+
+.show {
+    transform: translateY(0); 
+    opacity: 1; 
+}
+
+
+
+
+
+
+
+#reset-button {
+    background-color: pink; 
+    color: gray; 
+    border: none; 
+    border-radius: 5px;
+    padding: 10px 20px; 
+    cursor: pointer; 
+    font-size: 16px; 
+    transition: background-color 0.3s ease; 
+    }
+    
+    #reset-button:hover {
+    background-color: palevioletred;
+    }
+    .reset-container {
+        display: flex; 
+        justify-content: flex-end; 
+        position: absolute; 
+        top: 20px; 
+        right: 20px; 
+    }

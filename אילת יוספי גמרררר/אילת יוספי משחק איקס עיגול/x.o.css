@@ -1,0 +1,95 @@
+#toggleButton{
+    border:none;
+    background-color: beige;
+   font-size: 80px;
+
+}
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+}
+a {
+    text-decoration: none;
+    color: palevioletred;
+    display: block; 
+    margin: 10px 0; 
+    text-decoration: none; 
+    
+    font-size: 38px; 
+}
+
+a:hover {
+    color: pink; 
+    text-decoration: underline; 
+}
+.link-container {
+    position: absolute; 
+    top: 20px; 
+    left: 20px;
+    text-align: left;
+}
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: beige;
+}
+
+.container {
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 20px;
+    color: palevioletred;
+}
+
+#board {
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    gap: 10px;
+    margin: 0 auto;
+}
+
+.cell {
+    width: 100px;
+    height: 100px;
+    background-color: beige;
+    border:palevioletred solid 3px;
+    color: palevioletred;
+    font-size: 100px;
+}
+.play{
+    margin-left: -80vw;
+}
+ #p2{
+    font-size: 40px;
+    color:palevioletred
+}
+#p1{
+    font-size: 40px;
+    color:palevioletred
+}#reset-button {
+    background-color: pink; 
+    color: gray; 
+    border: none; 
+    border-radius: 5px;
+    padding: 10px 20px; 
+    cursor: pointer; 
+    font-size: 16px; 
+    transition: background-color 0.3s ease; 
+    }
+    
+    #reset-button:hover {
+    background-color: palevioletred;
+    }
+    .reset-container {
+        display: flex; 
+        justify-content: flex-end; 
+        position: absolute; 
+        top: 20px; 
+        right: 20px; 
+    }

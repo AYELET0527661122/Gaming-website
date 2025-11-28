@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="he">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>דף פרופיל</title>
+    <style>
+        body {
+            background-color: beige;
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            position: relative;
+        }
+        .profile-card {
+            background-color: palevioletred;
+            border-radius: 15px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            width: 300px;
+            text-align: center;
+        }
+        .profile-icon {
+            width: 100px;
+            height: 100px;
+            background-color: pink;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0 auto;
+            font-size: 50px;
+            color: #fff;
+        }
+        .profile-name {
+            font-size: 24px;
+            font-weight: bold;
+            margin: 10px 0;
+            color: #666;
+        }
+        .profile-points {
+            font-size: 18px;
+            color: #666;
+        }
+        a {
+            text-decoration: none;
+            color: palevioletred;
+            position: absolute;
+            top: 20px; 
+            left: 20px; 
+        }
+    </style>
+</head>
+<body>
+    <a href="index.html">לתפריט הראשי</a>
+    <div class="profile-card" id="profileCard">
+        <div class="profile-icon">👤</div>
+        <div class="profile-name" id="username"></div>
+        <div class="profile-points" id="points"></div>
+    </div>
+   
+    <script>
+        const username = localStorage.getItem('currentUser'); 
+        const password = localStorage.getItem('currentPassword');
+        const i = localStorage.getItem('currenti');
+        const users = JSON.parse(localStorage.getItem('userss'));
+        const userPoints = users[username][i].points;
+        document.getElementById('username').innerText = localStorage.getItem('currentUser');
+        document.getElementById('points').innerText = `מספר נקודות: ${userPoints}`;
+    </script>
+</body>
+</html>
